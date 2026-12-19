@@ -58,7 +58,9 @@ After completing the 3D model, change the workspace from Design mode to Drawing 
 
 <img width="578" height="390" alt="Screenshot 2026-11-18 194235" src="https://github.com/user-attachments/assets/19dfc95a-0396-4aca-aede-f729c585a914" />
 
-<img width="1017" height="707" alt="Screenshot 2026-11-18 194434" src="https://github.com/user-attachments/assets/ed4a070a-fc94-4381-86e6-a722390ac093" />
+<img width="937" height="686" alt="image" src="https://github.com/user-attachments/assets/91564cfb-6eda-4935-9d52-a408d16d2639" />
+
+
 
 ## RESULT:
 Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk Fusion sketching tools, dimensions and geometric constraints..
